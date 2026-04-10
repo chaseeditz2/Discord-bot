@@ -1,15 +1,11 @@
 {
-  "name": "pjks-staff-bot",
-  "version": "1.0.0",
-  "description": "Staff moderation bot",
+  "name": "PJKS-Staff-Bot",
+  "version": "2.0.0",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "discord.js": "^14.14.1",
-    "dotenv": "^16.4.5"
+    "discord.js": "^14.0.0"
   }
 }
