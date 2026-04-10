@@ -1,4 +1,3 @@
-require('dotenv').config();
 const { Client, GatewayIntentBits, PermissionsBitField } = require('discord.js');
 const fs = require('fs');
 const path = require('path');
@@ -59,8 +58,7 @@ client.on('interactionCreate', async interaction => {
     if (!interaction.isChatInputCommand()) return;
 
     const allowedGuilds = [
-        process.env.MAIN_GUILD_ID,
-        process.env.MOD_GUILD_ID
+        process.env.MAIN_GUILD_ID
     ];
 
     if (!allowedGuilds.includes(interaction.guildId)) {
@@ -215,7 +213,6 @@ client.on('interactionCreate', async interaction => {
 
     const allowedGuilds = [
         process.env.MAIN_GUILD_ID,
-        process.env.MOD_GUILD_ID
     ];
 
     if (!allowedGuilds.includes(interaction.guildId)) {
